@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- I used gemini AI for making this webpage. I asked it to make me a webpage with retro styling and no drop shaddow.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUPERMAN | Action Comics Splash Page</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-sky-600 text-slate-900 antialiased selection:bg-red-600 selection:text-yellow-300" style="background-image: radial-gradient(#0369a1 1.25px, transparent 1.25px); background-size: 16px 16px;">
+
+  <!-- Retro Comic Masthead -->
+  <header class="bg-amber-300 border-b border-amber-500/60 px-6 py-3 shadow-sm">
+    <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-widest">
+      <span class="bg-red-600 text-amber-200 px-3 py-1 rounded">
+        Action Comics // Issue #1
+      </span>
+      <span class="text-slate-900">
+        Truth • Justice • A Better Tomorrow
+      </span>
+      <span class="bg-blue-800 text-white px-3 py-1 rounded">
+        10¢
+      </span>
+    </div>
+  </header>
+
+  <!-- Main Retro Splash Panel -->
+  <main class="flex-1 flex items-center justify-center px-4 py-10">
+    <section class="w-full max-w-3xl bg-amber-50 border-2 border-amber-300/80 rounded-2xl p-6 sm:p-12 shadow-xl text-center">
+      
+      <!-- Top Caption Pill -->
+      <div class="inline-block bg-amber-200/80 border border-amber-400/60 rounded-full px-4 py-1 mb-6">
+        <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-slate-800">
+          Faster than a speeding bullet! More powerful than a locomotive!
+        </p>
+      </div>
+
+      <!-- Classic Diamond Crest Graphic (Pure HTML/SVG) -->
+      <div class="my-4 flex justify-center">
+        <svg class="w-36 h-32 sm:w-44 sm:h-36 drop-shadow-md" viewBox="0 0 200 160" role="img" aria-label="Retro Superman Diamond Crest">
+          <polygon points="40,10 160,10 195,55 100,150 5,55" fill="#facc15" stroke="#1e293b" stroke-width="5"/>
+          <polygon points="48,22 152,22 180,56 100,134 20,56" fill="#dc2626" stroke="#1e293b" stroke-width="3"/>
+          <text x="100" y="96" text-anchor="middle" font-family="Impact, Arial Black, sans-serif" font-weight="900" font-size="84" fill="#facc15" stroke="#1e293b" stroke-width="2.5">S</text>
+        </svg>
+      </div>
+
+      <!-- Bold Comic Title -->
+      <h1 class="text-5xl sm:text-7xl font-black italic uppercase tracking-tight text-red-600 mb-4 drop-shadow-sm">
+        SUPERMAN
+      </h1>
+
+      <!-- Subtitle / Tagline -->
+      <p class="max-w-xl mx-auto text-base sm:text-lg font-medium text-slate-700 leading-relaxed mb-8">
+        Up in the sky! Look! It’s a bird! It’s a plane! It’s the Man of Steel—champion of the oppressed and guardian of Metropolis!
+      </p>
+
+      <!-- Clean Retro Action Buttons -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#read" class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-red-600 hover:bg-red-700 text-amber-200 font-bold text-base uppercase tracking-wider shadow-md transition">
+          Read The Origin
+        </a>
+        <a href="#daily-planet" class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-blue-800 hover:bg-blue-900 text-white font-bold text-base uppercase tracking-wider shadow-md transition">
+          Daily Planet Extra
+        </a>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Retro Footer -->
+  <footer class="bg-red-700 text-amber-200 border-t border-red-800 py-4 px-6 text-center text-xs font-bold uppercase tracking-widest">
+    <p>Action Comics Splash Page • Built with HTML5 &amp; Tailwind CSS</p>
+  </footer>
+
+</body>
+</html>
